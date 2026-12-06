@@ -5,6 +5,66 @@
     display: none;
 }
 
+
+
+/* Подключаем локальные шрифты для работы в оффлайне */
+@font-face {
+    font-family: 'Bai Jamjuree';
+    src: url('res/fonts/BaiJamjuree-SemiBold.woff2') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Bluelands';
+    src: url('res/fonts/Bluelands.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Контейнер логотипа */
+.app-logo {
+    display: inline-flex;
+    align-items: baseline; /* Выравнивание по базовой линии текста */
+    gap: 8px;              /* Отступ между словами */
+    user-select: none;     /* Запрет выделения логотипа как текста */
+}
+
+/* Надпись BenzConfig */
+.logo-text {
+    font-family: 'Bai Jamjuree', sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+    color: #9e9e9e; /* Серый оттенок как на картинке */
+    letter-spacing: -0.5px;
+}
+
+/* Цифры 2.5 с градиентом */
+.logo-version {
+    font-family: 'Bluelands', sans-serif;
+    font-size: 32px;
+    
+    /* Градиент от фиолетового к оранжевому */
+    background: linear-gradient(90deg, #6228d7 0%, #ee2a7b 50%, #f97732 100%);
+    
+    /* Обрезка фона по контуру букв */
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+    
+    /* Небольшой запас справа, чтобы не обрезался наклонный край цифры 5 */
+    padding-right: 4px; 
+}
+
+
+
+
+
+
+
+
+
 #offlineIndicator {
     position: fixed;
     bottom: 10px;
