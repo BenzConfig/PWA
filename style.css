@@ -7,6 +7,20 @@
 
 
 
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('res/fonts/Manrope/Manrope.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
+
+
+
 /* Подключаем локальный шрифт Bluelands (Bai Jamjuree уже подключен ниже в файле) */
 @font-face {
     font-family: 'Bluelands';
