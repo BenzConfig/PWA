@@ -7,55 +7,49 @@
 
 
 
-/* Подключаем локальные шрифты для работы в оффлайне */
-@font-face {
-    font-family: 'Bai Jamjuree';
-    src: url('res/fonts/BaiJamjuree-SemiBold.woff2') format('woff2');
-    font-weight: 600;
-    font-style: normal;
-}
-
+/* Подключаем локальный шрифт Bluelands (Bai Jamjuree уже подключен ниже в файле) */
 @font-face {
     font-family: 'Bluelands';
-    src: url('res/fonts/Bluelands.woff2') format('woff2');
+    src: url('res/fonts/Bluelands/Bluelands.ttf') format('truetype');
     font-weight: normal;
     font-style: normal;
+    font-display: swap;
 }
 
-/* Контейнер логотипа */
+/* Контейнер логотипа в шапке */
 .app-logo {
     display: inline-flex;
-    align-items: baseline; /* Выравнивание по базовой линии текста */
-    gap: 8px;              /* Отступ между словами */
-    user-select: none;     /* Запрет выделения логотипа как текста */
+    align-items: baseline;
+    gap: 6px;
 }
 
 /* Надпись BenzConfig */
 .logo-text {
     font-family: 'Bai Jamjuree', sans-serif;
     font-weight: 600;
-    font-size: 28px;
-    color: #9e9e9e; /* Серый оттенок как на картинке */
-    letter-spacing: -0.5px;
+    font-size: 21px;
+    color: #969696; /* Цвет в тон вашим инпутам и макету */
+    letter-spacing: -0.3px;
+    line-height: 1;
 }
 
-/* Цифры 2.5 с градиентом */
+/* Цифры 2.5 с фирменным градиентом */
 .logo-version {
     font-family: 'Bluelands', sans-serif;
-    font-size: 32px;
+    font-size: 24px;
+    line-height: 1;
     
-    /* Градиент от фиолетового к оранжевому */
-    background: linear-gradient(90deg, #6228d7 0%, #ee2a7b 50%, #f97732 100%);
-    
-    /* Обрезка фона по контуру букв */
+    /* Ваш точный градиент из кнопки "Рассчитать" */
+    background: linear-gradient(90deg, #6224D7, #FF105E, #EBBE22);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
     color: transparent;
     
-    /* Небольшой запас справа, чтобы не обрезался наклонный край цифры 5 */
+    /* Запас справа, чтобы не обрезался наклонный край пятерки */
     padding-right: 4px; 
 }
+
 
 
 
